@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FastFood.web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b3a4b2197ebfb985947df7744d72b214c7ce1f69")]
 [assembly: System.Reflection.AssemblyProductAttribute("FastFood.web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FastFood.web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
