@@ -1,0 +1,12 @@
+G:\Project\FastFood.web\FastFood.Models\bin\Debug\net8.0\FastFood.Models.deps.json
+G:\Project\FastFood.web\FastFood.Models\bin\Debug\net8.0\FastFood.Models.dll
+G:\Project\FastFood.web\FastFood.Models\bin\Debug\net8.0\FastFood.Models.pdb
+G:\Project\FastFood.web\FastFood.Models\obj\Debug\net8.0\FastFood.Models.csproj.AssemblyReference.cache
+G:\Project\FastFood.web\FastFood.Models\obj\Debug\net8.0\FastFood.Models.GeneratedMSBuildEditorConfig.editorconfig
+G:\Project\FastFood.web\FastFood.Models\obj\Debug\net8.0\FastFood.Models.AssemblyInfoInputs.cache
+G:\Project\FastFood.web\FastFood.Models\obj\Debug\net8.0\FastFood.Models.AssemblyInfo.cs
+G:\Project\FastFood.web\FastFood.Models\obj\Debug\net8.0\FastFood.Models.csproj.CoreCompileInputs.cache
+G:\Project\FastFood.web\FastFood.Models\obj\Debug\net8.0\FastFood.Models.dll
+G:\Project\FastFood.web\FastFood.Models\obj\Debug\net8.0\refint\FastFood.Models.dll
+G:\Project\FastFood.web\FastFood.Models\obj\Debug\net8.0\FastFood.Models.pdb
+G:\Project\FastFood.web\FastFood.Models\obj\Debug\net8.0\ref\FastFood.Models.dll

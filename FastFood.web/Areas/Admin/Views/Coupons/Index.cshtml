@@ -1,0 +1,83 @@
+﻿@using FastFood.web.Areas.Admin.Controllers
+@model IEnumerable<FastFood.Models.Coupon>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Title)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Type)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Discount)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.MinimumAmount)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CoupanPicture)
+                
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IsActive)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Title)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Type)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Discount)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.MinimumAmount)
+            </td>
+            <td>
+                    @{
+                        string fstr = null;
+                        if (item.CoupanPicture != null)
+                        {
+                            var based64 = Convert.ToBase64String(item.CoupanPicture);
+                            fstr = string.Format("data:image/jpeg;base64,{0}", based64); // Corrected to 'jpeg'
+                        }
+                    }
+
+                    @if (item.CoupanPicture != null)
+                    {
+                        <img src="@fstr" height="50" width="50" />
+                    }
+                    else
+                    {
+                        <span>No Image Available</span>
+                    }
+                    @* @Html.DisplayFor(modelItem => item.CoupanPicture) *@
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsActive)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

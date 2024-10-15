@@ -1,0 +1,17 @@
+﻿@using FastFood.Models
+@model IEnumerable<ApplicationUser>
+@{
+    ViewData["Title"] = "Index";
+}
+<br />
+<div class="card">
+    <div class="row">
+        <div class="col-6">
+            <h2 class="card-title">All Users</h2>
+        </div>
+        <div class="col-6 text-right">
+            <a asp-area="Identity" asp-page="/Account/Register" class="btn btn-Info"><i class="fas fa-plus">Rigistory</i></a>
+        </div>
+        <p>...........</p>
+    </div>
+</div>

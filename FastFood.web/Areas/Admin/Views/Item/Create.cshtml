@@ -1,0 +1,83 @@
+﻿@model FastFood.web.ViewModels.ItemViewModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+<h3>Create</h3>
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create" enctype="multipart/form-data" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Title" class="control-label"></label>
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CategoryId" class="control-label">Choose Category</label>
+                <select id="Cat" asp-for="CategoryId" class="form-control" asp-items="@ViewBag.cat">
+                    <option value="">--Select Category--</option>
+                </select>
+                <span asp-validation-for="CategoryId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="SubCategoryId" class="control-label">Choose subCategory</label>
+                <select id="Sub" asp-for="SubCategoryId" class="form-control">
+                    <option value="">--Select Subcategory--</option>
+                </select>
+                <span asp-validation-for="SubCategoryId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Price" class="control-label"></label>
+                <input asp-for="Price" class="form-control" />
+                <span asp-validation-for="Price" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ImageUrl" class="control-label"></label>
+                <input asp-for="ImageUrl" type="file" class="form-control"/>
+                <span asp-validation-for="ImageUrl" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Description" class="control-label"></label>
+                <input asp-for="Description" class="form-control" />
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+           
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+
+        <!-- Include jQuery -->
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script>
+            $(document).ready(function () {
+
+                $('#Cat').change(function () {
+
+                    var categoryId = $(this).val();
+                    $.getJSON('GetSubCategory?catId=' + categoryId, function (data) {
+                        var subcat = $('#Sub');
+                        subcat.empty().append('<option value="">Select a subcategory</option>');
+
+                        $.each(data, function (index, subcategory) {
+                            subcat.append('<option value="' + subcategory.id + '">' + subcategory.title + '</option>');
+                        });
+                    });
+                });
+            });
+        </script>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

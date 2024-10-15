@@ -1,0 +1,385 @@
+{
+  "Files": [
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FastFood.web.bundle.scp.css",
+      "PackagePath": "staticwebassets\\FastFood.web.bundle.scp.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\02b62891-bcdc-4925-bad3-58ceada1213e-Fruit Smoothie Bowl.jpg",
+      "PackagePath": "staticwebassets\\Images\\Items\\02b62891-bcdc-4925-bad3-58ceada1213e-Fruit Smoothie Bowl.jpg"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\0b78e071-0be0-4d96-a857-99f4c3068840-Paratha (Aloo Paratha, Paneer Paratha).jpg",
+      "PackagePath": "staticwebassets\\Images\\Items\\0b78e071-0be0-4d96-a857-99f4c3068840-Paratha (Aloo Paratha, Paneer Paratha).jpg"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\18bc2e6d-4350-488f-af17-1c19184409ce-Roti.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\18bc2e6d-4350-488f-af17-1c19184409ce-Roti.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\1e975758-a49e-4875-8622-3ee363107b76-bbq-hamburger-hero.jpg",
+      "PackagePath": "staticwebassets\\Images\\Items\\1e975758-a49e-4875-8622-3ee363107b76-bbq-hamburger-hero.jpg"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\1f149d84-7d6a-4195-b4fe-b959589ef528-friesregular.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\1f149d84-7d6a-4195-b4fe-b959589ef528-friesregular.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\1fd5bd55-1d8f-4076-a213-4b3e650d7bc9-plain-Dosa.jpg",
+      "PackagePath": "staticwebassets\\Images\\Items\\1fd5bd55-1d8f-4076-a213-4b3e650d7bc9-plain-Dosa.jpg"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\22605e83-e168-4e84-823c-1731967d59e2-Cheeseburger.jpg",
+      "PackagePath": "staticwebassets\\Images\\Items\\22605e83-e168-4e84-823c-1731967d59e2-Cheeseburger.jpg"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\29f1968a-8405-47ab-af7b-7410c0fe1654-bbq-chicken-pizza.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\29f1968a-8405-47ab-af7b-7410c0fe1654-bbq-chicken-pizza.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\3bc6c83b-2f2a-4b9a-a43f-4083f3fedf57-coockies.jpg",
+      "PackagePath": "staticwebassets\\Images\\Items\\3bc6c83b-2f2a-4b9a-a43f-4083f3fedf57-coockies.jpg"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\5a91b14f-0d17-40c3-a7ad-d860272fcc1f-Aloo-Tikki-LS-1.jpg",
+      "PackagePath": "staticwebassets\\Images\\Items\\5a91b14f-0d17-40c3-a7ad-d860272fcc1f-Aloo-Tikki-LS-1.jpg"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\5cf509de-2cd7-4381-9762-bd5f742a7e63-Raita (Cucumber Raita, Boondi Raita).jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\5cf509de-2cd7-4381-9762-bd5f742a7e63-Raita (Cucumber Raita, Boondi Raita).jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\665be966-89ca-4177-b59f-0d880bc4c127-Vegetable Biryani.jpg",
+      "PackagePath": "staticwebassets\\Images\\Items\\665be966-89ca-4177-b59f-0d880bc4c127-Vegetable Biryani.jpg"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\7070deb0-7549-4587-b091-d73fccc33d4f-Poha (flattened rice with spices and vegetables).jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\7070deb0-7549-4587-b091-d73fccc33d4f-Poha (flattened rice with spices and vegetables).jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\99653c5a-cb3c-4b20-b28e-19bb05ffd457-Kachumber (Cucumber, Tomato, Onion Salad).jpg",
+      "PackagePath": "staticwebassets\\Images\\Items\\99653c5a-cb3c-4b20-b28e-19bb05ffd457-Kachumber (Cucumber, Tomato, Onion Salad).jpg"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\9e4f93ed-9ebb-46b1-8129-49ccec7c26c5-Dahi (yogurt) with fruits and nuts.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\9e4f93ed-9ebb-46b1-8129-49ccec7c26c5-Dahi (yogurt) with fruits and nuts.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\a8e5e0a8-2d43-41c0-abf9-4f313fb8801d-Pulao.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\a8e5e0a8-2d43-41c0-abf9-4f313fb8801d-Pulao.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\b0cde6b5-db8b-4414-a1a8-058b16a9023c-images.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\b0cde6b5-db8b-4414-a1a8-058b16a9023c-images.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\bd46e41e-8892-43eb-9cb8-fc904a002fbb-image-894677-1715678908.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\bd46e41e-8892-43eb-9cb8-fc904a002fbb-image-894677-1715678908.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\cd950ef5-d7a8-497a-9bf9-0f570d74f8d0-Baingan Bharta.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\cd950ef5-d7a8-497a-9bf9-0f570d74f8d0-Baingan Bharta.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\cfc8831d-2882-45e3-828c-e695d3476918-Vada_3.webp",
+      "PackagePath": "staticwebassets\\Images\\Items\\cfc8831d-2882-45e3-828c-e695d3476918-Vada_3.webp"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\d77cbea2-49b3-4829-8515-d8eedb00b8ce-vegetable-curry-recipe.jpg",
+      "PackagePath": "staticwebassets\\Images\\Items\\d77cbea2-49b3-4829-8515-d8eedb00b8ce-vegetable-curry-recipe.jpg"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\dbab1703-6d25-4908-8d14-8f685a156624-patoto-fries.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\dbab1703-6d25-4908-8d14-8f685a156624-patoto-fries.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\e1a09af0-cf1b-4ff0-afa5-bc5231ac74f5-Curries Paneer Butter Masala.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\e1a09af0-cf1b-4ff0-afa5-bc5231ac74f5-Curries Paneer Butter Masala.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\e267b075-4b29-4acb-a903-5c8c4b6713dd-Upma (semolina porridge with vegetables).jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\e267b075-4b29-4acb-a903-5c8c4b6713dd-Upma (semolina porridge with vegetables).jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\edb51e29-25a9-47f8-a476-f7d27680f233-masalaDosa.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\edb51e29-25a9-47f8-a476-f7d27680f233-masalaDosa.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\edc73046-30d9-420c-b7db-d38d5c093329-Cereals and Porridge.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\edc73046-30d9-420c-b7db-d38d5c093329-Cereals and Porridge.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\ef017285-d86b-4fb2-b7a6-5bbee0cfc6e2-Curries Dal Tadka.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\ef017285-d86b-4fb2-b7a6-5bbee0cfc6e2-Curries Dal Tadka.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\ef211537-8a29-4e64-a3c3-65061e040098-Curries Chana Masala.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\ef211537-8a29-4e64-a3c3-65061e040098-Curries Chana Masala.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\f0521072-996d-493c-8cab-613fe3b53b73-milksheck.jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\f0521072-996d-493c-8cab-613fe3b53b73-milksheck.jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\f6138c27-1263-405a-b1c0-924af3539dcc-Naan (Plain, Garlic, Butter).jfif",
+      "PackagePath": "staticwebassets\\Images\\Items\\f6138c27-1263-405a-b1c0-924af3539dcc-Naan (Plain, Garlic, Butter).jfif"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FastFood.web.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.FastFood.web.props",
+      "PackagePath": "build\\FastFood.web.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.FastFood.web.props",
+      "PackagePath": "buildMultiTargeting\\FastFood.web.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.FastFood.web.props",
+      "PackagePath": "buildTransitive\\FastFood.web.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,15 @@
+G:\Project\FastFood.web\FastFood.Repository\obj\Debug\net8.0\FastFood.Repository.csproj.AssemblyReference.cache
+G:\Project\FastFood.web\FastFood.Repository\obj\Debug\net8.0\FastFood.Repository.GeneratedMSBuildEditorConfig.editorconfig
+G:\Project\FastFood.web\FastFood.Repository\obj\Debug\net8.0\FastFood.Repository.AssemblyInfoInputs.cache
+G:\Project\FastFood.web\FastFood.Repository\obj\Debug\net8.0\FastFood.Repository.AssemblyInfo.cs
+G:\Project\FastFood.web\FastFood.Repository\obj\Debug\net8.0\FastFood.Repository.csproj.CoreCompileInputs.cache
+G:\Project\FastFood.web\FastFood.Repository\bin\Debug\net8.0\FastFood.Repository.deps.json
+G:\Project\FastFood.web\FastFood.Repository\bin\Debug\net8.0\FastFood.Repository.dll
+G:\Project\FastFood.web\FastFood.Repository\bin\Debug\net8.0\FastFood.Repository.pdb
+G:\Project\FastFood.web\FastFood.Repository\bin\Debug\net8.0\FastFood.Models.dll
+G:\Project\FastFood.web\FastFood.Repository\bin\Debug\net8.0\FastFood.Models.pdb
+G:\Project\FastFood.web\FastFood.Repository\obj\Debug\net8.0\FastFood.46B052DB.Up2Date
+G:\Project\FastFood.web\FastFood.Repository\obj\Debug\net8.0\FastFood.Repository.dll
+G:\Project\FastFood.web\FastFood.Repository\obj\Debug\net8.0\refint\FastFood.Repository.dll
+G:\Project\FastFood.web\FastFood.Repository\obj\Debug\net8.0\FastFood.Repository.pdb
+G:\Project\FastFood.web\FastFood.Repository\obj\Debug\net8.0\ref\FastFood.Repository.dll

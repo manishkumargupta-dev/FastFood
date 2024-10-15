@@ -1,0 +1,71 @@
+﻿@model FastFood.web.ViewModels.ItemListViewModel
+
+<style>
+    .bg-dark {
+        background-color: #343a40;
+    }
+
+    .text-light {
+        color: #f8f9fa;
+    }
+
+    .rounded-circle {
+        border-radius: 50% !important;
+    }
+</style>
+    <div class="container">
+        @*discount coupan *@
+        <div class="jumbotron text-center">
+            <h1><span class="text-success">50-80% Off</span><br>amazon.in</h1>
+        </div>
+
+    <ul id="menu-filters" class="menu-filter-list list-inline text-center">
+        <li data-search="online-food" class="active btn btn-secondary ml-1 mr-1">Show All</li>
+        @foreach (var category in Model.Categories)
+        {
+            <li class="list-inline-item m-lg-1 mr-1" data-search="@category.Title.Replace(" ", string.Empty)">
+                <a href="#@category.Id" class="btn btn-outline-secondary">@category.Title</a>
+            </li>
+        }
+    </ul>
+    @foreach(var category in Model.Categories)
+    {
+        <div class="row" id="@category.Id">
+            @{
+                var items = (from i in Model.Items
+                            join s in Model.Categories on i.CategoryId equals s.Id
+                            where s.Id == category.Id
+                            select i).ToList();
+            }
+            <h3 class="underline">@category.Title</h3> <br />
+        </div>
+            @foreach (var i in items)
+            {
+                <div class="container">
+                    <div class="row p-3 bg-smoke text-dark border rounded">
+                        <div class="col-sm-3 text-center">
+                            <img src="@Url.Content(i.Image)" class="img-fluid rounded-circle " style="height:150px; width:150px;" alt="@i.Title" />
+                        </div>
+                        <div class="col-sm-6 col-md-5">
+                            <h4 class="mt-2">@i.Title</h4>
+                            <div class="mt-4">
+                                <h5 class="mb-3">@i.Price</h5>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <button class="btn btn-secondary me-2" type="button"><b>-</b></button>
+                                <input type="number" value="0" class="form-control w-25" readonly />
+                                <button class="btn btn-secondary mx-2" type="button"><b>+</b></button>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mt-2 mt-md-0">
+                            <p>@i.Description</p>
+                        </div>
+                        <div class="col-md-3 text-center mt-3">
+                            <a href="#" class="btn btn-dark">View Details</a>
+                        </div>
+                    </div>
+                    <br />
+                </div>
+            }
+    }
+</div>

@@ -1,0 +1,36 @@
+﻿@using FastFood.web.Models
+
+@if (TempData[OperationResult.Sucess] != null)
+{
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" />
+
+    <script type="text/javascript">
+        toastr.success('@TempData[OperationResult.Sucess]');
+    </script>
+
+}
+@if (TempData[OperationResult.Error] != null)
+{
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" />
+
+    <script type="text/javascript">
+        toastr.error('@TempData[OperationResult.Error]');
+    </script>
+
+}
+
+@if (TempData[OperationResult.Massage] != null)
+{
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" />
+
+    <script type="text/javascript">
+        toastr.error('@TempData[OperationResult.Error]');
+    </script>
+
+}
