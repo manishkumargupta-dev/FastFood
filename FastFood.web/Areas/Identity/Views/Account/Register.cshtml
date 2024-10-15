@@ -1,0 +1,65 @@
+﻿@model FastFood.web.ViewModels.UserRegisterModel
+
+<form asp-controller="Admin" asp-action="UserRegister" method="post" role="form">
+
+    <h2>Register</h2><hr />
+    <div asp-validation-summary="All" class="text-danger"></div>
+    <div class="form-control">
+        <label asp-for="Name" class="col-sm-2"></label>
+        <div class="col-sm-10">
+            <input asp-for="Name" class="form-control" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+    </div>
+    <div class="form-control">
+        <label asp-for="City" class="col-sm-2"></label>
+        <div class="col-sm-10">
+            <input asp-for="City" class="form-control" />
+            <span asp-validation-for="City" class="text-danger"></span>
+        </div>
+    </div>
+    <div class="form-control">
+        <label asp-for="Address" class="col-sm-2"></label>
+        <div class="col-sm-10">
+            <input asp-for="Address" class="form-control" />
+            <span asp-validation-for="Address" class="text-danger"></span>
+        </div>
+    </div>
+    <div class="form-control">
+        <label asp-for="PostalCode" class="col-sm-2"></label>
+        <div class="col-sm-10">
+            <input asp-for="PostalCode" class="form-control" />
+            <span asp-validation-for="PostalCode" class="text-danger"></span>
+        </div>
+    </div>
+    <div class="form-control">
+        <label asp-for="Email" class="col-sm-2"></label>
+        <div class="col-sm-10">
+            <input asp-for="Email" class="form-control" />
+            <span asp-validation-for="Email" class="text-danger"></span>
+        </div>
+    </div>
+    <div class="form-control">
+        <label asp-for="Password" class="col-sm-2"></label>
+        <div class="col-sm-10">
+            <input asp-for="Password" class="form-control" />
+            <span asp-validation-for="Password" class="text-danger"></span>
+        </div>
+    </div>
+    <div class="form-control">
+        <label asp-for="ConfPassword" class="col-sm-2"></label>
+        <div class="col-sm-10">
+            <input asp-for="ConfPassword" class="form-control" />
+            <span asp-validation-for="ConfPassword" class="text-danger"></span>
+        </div>
+    </div>
+
+    <div class="form-control">
+        <div class="col-sm-4">
+            <button type="submit" class="btn btn-primary">Register</button>
+        </div>
+    </div>
+
+</form>
+
+
