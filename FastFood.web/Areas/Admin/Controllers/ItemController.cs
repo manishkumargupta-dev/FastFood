@@ -17,11 +17,9 @@ namespace FastFood.web.Areas.Admin.Controllers
     {
         private readonly ApplicationDbContext _db;
         private readonly IWebHostEnvironment _environment;
-        private readonly IMapper mapper;
-        public ItemController(ApplicationDbContext _db, IMapper mapper, IWebHostEnvironment environment)
+        public ItemController(ApplicationDbContext db, IWebHostEnvironment environment)
         {
-            this._db = _db;
-            this.mapper = mapper;
+            _db = db;
             _environment = environment;
         }
 
@@ -80,9 +78,9 @@ namespace FastFood.web.Areas.Admin.Controllers
                              where i.CategoryID == catId
                              select new SubcategoryViewModel
                              {
-                                 Id =i.Id,
-                                 Title=i.Title,
-                                 CategoryID=i.CategoryID
+                                 Id = i.Id,
+                                 Title = i.Title,
+                                 CategoryID = i.CategoryID
                              }).ToListAsync();
             return Json(sub);
         }
@@ -99,37 +97,37 @@ namespace FastFood.web.Areas.Admin.Controllers
                                where it.Title == item.Title
                                      && it.SubCategoryId == item.SubCategoryId
                                      && it.CategoryId == item.CategoryId
-                                     && it.Price==item.Price
+                                     && it.Price == item.Price
                                select it).FirstOrDefaultAsync();
 
-            if (check!=null)
+            if (check != null)
             {
                 TempData[OperationResult.Error] = "Data alredy exist";
                 return RedirectToAction("Create");
             }
-            
-            Item i=new Item();
+
+            Item i = new Item();
             if (ModelState.IsValid)
             {
-                if (item.ImageUrl!= null && item.ImageUrl.Length>0)
+                if (item.ImageUrl != null && item.ImageUrl.Length > 0)
                 {
                     var uploadurl = @"Images/Items";
-                    var fileName=Guid.NewGuid().ToString()+ "-" + item.ImageUrl.FileName;
-                    var path=Path.Combine(_environment.WebRootPath, uploadurl,fileName);
+                    var fileName = Guid.NewGuid().ToString() + "-" + item.ImageUrl.FileName;
+                    var path = Path.Combine(_environment.WebRootPath, uploadurl, fileName);
                     Directory.CreateDirectory(Path.Combine(_environment.WebRootPath, uploadurl));
-                    await item.ImageUrl.CopyToAsync(new FileStream(path,FileMode.Create));
+                    await item.ImageUrl.CopyToAsync(new FileStream(path, FileMode.Create));
                     i.Image = "~/" + uploadurl + "/" + fileName;
                     i.Id = item.Id;
                     i.Title = item.Title;
                     i.Price = item.Price;
                     i.Description = item.Description;
                     i.CategoryId = item.CategoryId;
-                    i.SubCategoryId=item.SubCategoryId;
+                    i.SubCategoryId = item.SubCategoryId;
                 }
                 else
                 {
                     TempData[OperationResult.Error] = "Image not found";
-                    return View("Create", new {item});
+                    return View("Create", new { item });
                 }
             }
             await _db.Item.AddAsync(i);
@@ -140,16 +138,17 @@ namespace FastFood.web.Areas.Admin.Controllers
         [HttpGet]
         public async Task<IActionResult> Edit(int id)
         {
-            var item = await _db.Item.FirstOrDefaultAsync(x=>x.Id==id);
-            if(item == null||id<=0)
+            var item = await _db.Item.FirstOrDefaultAsync(x => x.Id == id);
+            if (item == null || id <= 0)
             {
                 TempData[OperationResult.Error] = "Data not found";
                 return RedirectToAction("Index");
             }
 
-            ViewBag.cat =new SelectList(await _db.Category.ToListAsync(), "Id", "Title",item.CategoryId);
-            ViewBag.subcat= new SelectList(await _db.Subcategory.ToListAsync(),"Id", "Title",item.SubCategoryId);
-            ItemViewModel it = new ItemViewModel() {
+            ViewBag.cat = new SelectList(await _db.Category.ToListAsync(), "Id", "Title", item.CategoryId);
+            ViewBag.subcat = new SelectList(await _db.Subcategory.ToListAsync(), "Id", "Title", item.SubCategoryId);
+            ItemViewModel it = new ItemViewModel()
+            {
                 Id = item.Id,
                 Title = item.Title,
                 Description = item.Description,
@@ -162,53 +161,53 @@ namespace FastFood.web.Areas.Admin.Controllers
         [HttpPost]
         public async Task<IActionResult> Edit(ItemViewModel item)
         {
-            var itemscheck= await _db.Item.FirstOrDefaultAsync(i => 
+            var itemscheck = await _db.Item.FirstOrDefaultAsync(i =>
                                     i.Title.Trim().ToLower() == item.Title.Trim().ToLower()
-                                    && i.Price == item.Price 
-                                    && i.CategoryId == item.CategoryId 
-                                   && i.SubCategoryId == item.SubCategoryId 
+                                    && i.Price == item.Price
+                                    && i.CategoryId == item.CategoryId
+                                   && i.SubCategoryId == item.SubCategoryId
                                    && i.Description.Trim().ToLower() == item.Description.Trim().ToLower());
             if (itemscheck != null)
             {
                 TempData[OperationResult.Error] = "Data alredy exists";
                 return RedirectToAction("Index");
             }
-            var Uitem=await _db.Item.FirstOrDefaultAsync(x=>x.Id==item.Id);
+            var Uitem = await _db.Item.FirstOrDefaultAsync(x => x.Id == item.Id);
             if (Uitem == null)
             {
                 TempData[OperationResult.Error] = "Data not found";
                 return RedirectToAction("Index");
             }
 
-                if (item.ImageUrl!=null)
+            if (item.ImageUrl != null)
+            {
+                if (Uitem.Image != null)
                 {
-                    if (Uitem.Image != null)
+                    var reletvePath = Uitem.Image.Replace("~/", string.Empty);
+                    var absulatePath = Path.Combine(_environment.WebRootPath, reletvePath);
+                    //file exists
+                    if (System.IO.File.Exists(absulatePath))
                     {
-                        var reletvePath = Uitem.Image.Replace("~/",string.Empty);
-                        var absulatePath = Path.Combine(_environment.WebRootPath,reletvePath);
-                        //file exists
-                        if (System.IO.File.Exists(absulatePath))
-                        {
                         //Image delete
-                            await Task.Run(() => System.IO.File.Delete(absulatePath));
-                        }
+                        await Task.Run(() => System.IO.File.Delete(absulatePath));
                     }
-                    var uploadlocation = @"Images/Items";
-                    var filename=Guid.NewGuid().ToString()+"-"+item.ImageUrl.FileName;
-                    var path = Path.Combine(_environment.WebRootPath, uploadlocation, filename);
-                    await Task.Run(()=> item.ImageUrl.CopyToAsync(new FileStream(path, FileMode.Create)));
-                        Uitem.Image = "~/" + uploadlocation + "/" + filename;
                 }
+                var uploadlocation = @"Images/Items";
+                var filename = Guid.NewGuid().ToString() + "-" + item.ImageUrl.FileName;
+                var path = Path.Combine(_environment.WebRootPath, uploadlocation, filename);
+                await Task.Run(() => item.ImageUrl.CopyToAsync(new FileStream(path, FileMode.Create)));
+                Uitem.Image = "~/" + uploadlocation + "/" + filename;
+            }
             Uitem.Title = item.Title;
             Uitem.Description = item.Description;
             Uitem.Price = item.Price;
             Uitem.CategoryId = item.CategoryId;
-                if (item.SubCategoryId > 0)
-                {
-                    Uitem.SubCategoryId = item.SubCategoryId;
-                }
+            if (item.SubCategoryId > 0)
+            {
+                Uitem.SubCategoryId = item.SubCategoryId;
+            }
 
-            
+
 
             await _db.SaveChangesAsync();
             return RedirectToAction("Index");
@@ -217,19 +216,20 @@ namespace FastFood.web.Areas.Admin.Controllers
         public async Task<IActionResult> Delete(int id)
         {
             var item = await _db.Item.FirstOrDefaultAsync(x => x.Id == id);
-            if (item == null) 
+            if (item == null)
             {
                 TempData[OperationResult.Error] = "Data not found";
                 return RedirectToAction("Index");
             }
             ViewBag.cat = new SelectList(await _db.Category.ToListAsync(), "Id", "Title", item.CategoryId);
             ViewBag.subcat = new SelectList(await _db.Subcategory.ToListAsync(), "Id", "Title", item.SubCategoryId);
-            ItemViewModel it = new ItemViewModel() {
+            ItemViewModel it = new ItemViewModel()
+            {
                 Id = item.Id,
                 Title = item.Title,
                 Description = item.Description,
                 Price = item.Price,
-                Image=item.Image,
+                Image = item.Image,
                 CategoryId = item.CategoryId,
                 SubCategoryId = item.SubCategoryId,
             };
@@ -251,7 +251,7 @@ namespace FastFood.web.Areas.Admin.Controllers
             }
             if (Ditem.Image != null)
             {
-                var reletiv = Ditem.Image.Replace("~/",string.Empty);
+                var reletiv = Ditem.Image.Replace("~/", string.Empty);
                 var apsolute = Path.Combine(_environment.WebRootPath, reletiv);
                 if (apsolute != null)
                 {

@@ -1,4 +1,6 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Mvc.Rendering;
+using System.ComponentModel.DataAnnotations;
 
 namespace FastFood.web.ViewModels
 {
@@ -25,5 +27,10 @@ namespace FastFood.web.ViewModels
         [Display(Name = "Confirm Password")]
         [Compare("Password", ErrorMessage = "Password Did't Match")]
         public string ConfPassword { get; set; } = "";
+
+
+        public IEnumerable<SelectListItem>? roleList { get; set; }
+
+        public string RoleSelected { get; set; } = "";
     }
 }

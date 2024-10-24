@@ -1,5 +1,4 @@
 using FastFood.Repository;
-using FastFood.web.AutoMapperProfile;
 using FastFood.web.Models;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.UI.Services;
@@ -20,16 +19,23 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 
 
 builder.Services.AddIdentity<IdentityUser, IdentityRole>()
-    .AddEntityFrameworkStores<ApplicationDbContext>()
-    .AddDefaultUI()
-    .AddDefaultTokenProviders();
+    .AddEntityFrameworkStores<ApplicationDbContext>();
 
-builder.Services.AddScoped<IDbInitializer, DbInitializer>();
-builder.Services.AddScoped<IEmailSender, EmailSender>();
+builder.Services.Configure<IdentityOptions>(opt =>
+{
+    opt.Password.RequiredLength = 5;
+    opt.Password.RequireLowercase = true;
+    opt.Password.RequireNonAlphanumeric = true;
+    opt.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromSeconds(30);
+    opt.Lockout.MaxFailedAccessAttempts = 3;
+});
+
+
+//builder.Services.AddScoped<IDbInitializer, DbInitializer>();
+//builder.Services.AddScoped<IEmailSender, EmailSender>();
 
 builder.Services.AddRazorPages();
-
-builder.Services.AddAutoMapper(typeof(AutoMappingProfile));
+//builder.Services.AddAutoMapper(typeof(AutoMappingProfile));
 
 var app = builder.Build();
 
@@ -52,10 +58,12 @@ app.UseAuthorization();
 
 
 
+
 app.MapControllerRoute(
     name: "default",
-    pattern: "{area=admin}/{controller=Categories}/{action=Index}/{id?}"
+    pattern: "{area=Customer}/{controller=Home}/{action=Index}/{id?}"
 
     );
+
 app.MapRazorPages();
 app.Run();

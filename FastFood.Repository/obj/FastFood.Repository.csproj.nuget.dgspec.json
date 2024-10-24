@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "G:\\Project\\FastFood\\FastFood.Repository\\FastFood.Repository.csproj": {}
+    "E:\\Project\\FastFood\\FastFood.Repository\\FastFood.Repository.csproj": {}
   },
   "projects": {
-    "G:\\Project\\FastFood\\FastFood.Models\\FastFood.Models.csproj": {
+    "E:\\Project\\FastFood\\FastFood.Models\\FastFood.Models.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "G:\\Project\\FastFood\\FastFood.Models\\FastFood.Models.csproj",
+        "projectUniqueName": "E:\\Project\\FastFood\\FastFood.Models\\FastFood.Models.csproj",
         "projectName": "FastFood.Models",
-        "projectPath": "G:\\Project\\FastFood\\FastFood.Models\\FastFood.Models.csproj",
+        "projectPath": "E:\\Project\\FastFood\\FastFood.Models\\FastFood.Models.csproj",
         "packagesPath": "C:\\Users\\MANISH GUPTA\\.nuget\\packages\\",
-        "outputPath": "G:\\Project\\FastFood\\FastFood.Models\\obj\\",
+        "outputPath": "E:\\Project\\FastFood\\FastFood.Models\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -75,14 +75,14 @@
         }
       }
     },
-    "G:\\Project\\FastFood\\FastFood.Repository\\FastFood.Repository.csproj": {
+    "E:\\Project\\FastFood\\FastFood.Repository\\FastFood.Repository.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "G:\\Project\\FastFood\\FastFood.Repository\\FastFood.Repository.csproj",
+        "projectUniqueName": "E:\\Project\\FastFood\\FastFood.Repository\\FastFood.Repository.csproj",
         "projectName": "FastFood.Repository",
-        "projectPath": "G:\\Project\\FastFood\\FastFood.Repository\\FastFood.Repository.csproj",
+        "projectPath": "E:\\Project\\FastFood\\FastFood.Repository\\FastFood.Repository.csproj",
         "packagesPath": "C:\\Users\\MANISH GUPTA\\.nuget\\packages\\",
-        "outputPath": "G:\\Project\\FastFood\\FastFood.Repository\\obj\\",
+        "outputPath": "E:\\Project\\FastFood\\FastFood.Repository\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -104,8 +104,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "G:\\Project\\FastFood\\FastFood.Models\\FastFood.Models.csproj": {
-                "projectPath": "G:\\Project\\FastFood\\FastFood.Models\\FastFood.Models.csproj"
+              "E:\\Project\\FastFood\\FastFood.Models\\FastFood.Models.csproj": {
+                "projectPath": "E:\\Project\\FastFood\\FastFood.Models\\FastFood.Models.csproj"
               }
             }
           }

@@ -17,131 +17,139 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = FastFood.web
 build_property.RootNamespace = FastFood.web
-build_property.ProjectDir = G:\Project\FastFood\FastFood.web\
+build_property.ProjectDir = E:\Project\FastFood\FastFood.web\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = true
-build_property.MSBuildProjectDirectory = G:\Project\FastFood\FastFood.web
+build_property.MSBuildProjectDirectory = E:\Project\FastFood\FastFood.web
 build_property._RazorSourceGeneratorDebug = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Categories/Create.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Categories/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ2F0ZWdvcmllc1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Categories/Delete.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Categories/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ2F0ZWdvcmllc1xEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Categories/Edit.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Categories/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ2F0ZWdvcmllc1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Categories/Index.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Categories/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ2F0ZWdvcmllc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Coupons/Create.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Coupons/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ291cG9uc1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Coupons/Delete.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Coupons/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ291cG9uc1xEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Coupons/Edit.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Coupons/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ291cG9uc1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Coupons/Index.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Coupons/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQ291cG9uc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Item/Create.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Item/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcSXRlbVxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Item/Delete.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Item/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcSXRlbVxEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Item/Edit.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Item/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcSXRlbVxFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Item/Index.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Item/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcSXRlbVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/SubCategories/Create.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/SubCategories/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU3ViQ2F0ZWdvcmllc1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/SubCategories/Delete.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/SubCategories/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU3ViQ2F0ZWdvcmllc1xEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/SubCategories/Edit.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/SubCategories/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU3ViQ2F0ZWdvcmllc1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/SubCategories/Index.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/SubCategories/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcU3ViQ2F0ZWdvcmllc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Admin/Views/Users/Index.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Admin/Views/Users/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcVXNlcnNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Customer/Views/Home/Index.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Customer/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQ3VzdG9tZXJcVmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/Identity/Views/Account/Register.cshtml]
-build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcVmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+[E:/Project/FastFood/FastFood.web/Areas/Users/Views/Account/Lockout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcVXNlcnNcVmlld3NcQWNjb3VudFxMb2Nrb3V0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/_ViewImports.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/Users/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcVXNlcnNcVmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Project/FastFood/FastFood.web/Areas/Users/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcVXNlcnNcVmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Project/FastFood/FastFood.web/Areas/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Areas/_ViewStart.cshtml]
+[E:/Project/FastFood/FastFood.web/Areas/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Views/Home/Index.cshtml]
+[E:/Project/FastFood/FastFood.web/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Views/Home/Privacy.cshtml]
+[E:/Project/FastFood/FastFood.web/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Views/Shared/Error.cshtml]
+[E:/Project/FastFood/FastFood.web/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Views/Shared/_LoginPartial.cshtml]
+[E:/Project/FastFood/FastFood.web/Views/Shared/_LoginPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Views/Shared/_NotificationMsgPartial.cshtml]
+[E:/Project/FastFood/FastFood.web/Views/Shared/_NotificationMsgPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Ob3RpZmljYXRpb25Nc2dQYXJ0aWFsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Views/Shared/_ValidationScriptsPartial.cshtml]
+[E:/Project/FastFood/FastFood.web/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Views/_ViewImports.cshtml]
+[E:/Project/FastFood/FastFood.web/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Views/_ViewStart.cshtml]
+[E:/Project/FastFood/FastFood.web/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[G:/Project/FastFood/FastFood.web/Views/Shared/_Layout.cshtml]
+[E:/Project/FastFood/FastFood.web/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-4deevn2q4m

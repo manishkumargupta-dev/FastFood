@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "G:\\Project\\FastFood\\FastFood.Services\\FastFood.Services.csproj",
+      "projectUniqueName": "E:\\Project\\FastFood\\FastFood.Services\\FastFood.Services.csproj",
       "projectName": "FastFood.Services",
-      "projectPath": "G:\\Project\\FastFood\\FastFood.Services\\FastFood.Services.csproj",
+      "projectPath": "E:\\Project\\FastFood\\FastFood.Services\\FastFood.Services.csproj",
       "packagesPath": "C:\\Users\\MANISH GUPTA\\.nuget\\packages\\",
-      "outputPath": "G:\\Project\\FastFood\\FastFood.Services\\obj\\",
+      "outputPath": "E:\\Project\\FastFood\\FastFood.Services\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

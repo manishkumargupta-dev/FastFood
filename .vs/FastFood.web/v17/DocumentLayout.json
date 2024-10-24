@@ -1,7 +1,16 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "G:\\Project\\FastFood\\",
-  "Documents": [],
+  "WorkspaceRootPath": "E:\\Project\\FastFood\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19B62EDF-6306-461B-9357-FC97C2E87A28}|FastFood.web\\FastFood.web.csproj|e:\\project\\fastfood\\fastfood.web\\areas\\users\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B62EDF-6306-461B-9357-FC97C2E87A28}|FastFood.web\\FastFood.web.csproj|solutionrelative:fastfood.web\\areas\\users\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B62EDF-6306-461B-9357-FC97C2E87A28}|FastFood.web\\FastFood.web.csproj|e:\\project\\fastfood\\fastfood.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B62EDF-6306-461B-9357-FC97C2E87A28}|FastFood.web\\FastFood.web.csproj|solutionrelative:fastfood.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 1,
@@ -9,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 344,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -22,6 +31,36 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Project\\FastFood\\FastFood.web\\Program.cs",
+              "RelativeDocumentMoniker": "FastFood.web\\Program.cs",
+              "ToolTip": "E:\\Project\\FastFood\\FastFood.web\\Program.cs",
+              "RelativeToolTip": "FastFood.web\\Program.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABQAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-24T16:15:57.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\Project\\FastFood\\FastFood.web\\Areas\\Users\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "FastFood.web\\Areas\\Users\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\Project\\FastFood\\FastFood.web\\Areas\\Users\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "FastFood.web\\Areas\\Users\\Controllers\\AccountController.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAYwCEAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-24T15:46:06.189Z",
+              "EditorCaption": ""
             }
           ]
         }

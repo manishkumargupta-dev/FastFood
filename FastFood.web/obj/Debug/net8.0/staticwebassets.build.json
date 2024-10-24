@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "G1DaFSH3koVDB64cJWuJ6fywQnCiZSeCpRIU0ciGZnM=",
+  "Hash": "70jlZpl+j46km/KS35PvEepekzwh8tjLMZPVVqBUvcM=",
   "Source": "FastFood.web",
   "BasePath": "_content/FastFood.web",
   "Mode": "Default",
@@ -10,7 +10,7 @@
     {
       "Name": "FastFood.web\\wwwroot",
       "Source": "FastFood.web",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "Pattern": "**"
     }
@@ -1157,10 +1157,10 @@
       "OriginalItemSpec": "C:\\Users\\MANISH GUPTA\\.nuget\\packages\\microsoft.aspnetcore.identity.ui\\8.0.8\\staticwebassets\\V5\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\bundle\\FastFood.web.styles.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\bundle\\FastFood.web.styles.css",
       "SourceId": "FastFood.web",
       "SourceType": "Computed",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "FastFood.web.styles.css",
       "AssetKind": "All",
@@ -1173,13 +1173,13 @@
       "AssetTraitValue": "ApplicationBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "G:\\Project\\FastFood.web\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\bundle\\FastFood.web.styles.css"
+      "OriginalItemSpec": "E:\\Project\\FastFood\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\bundle\\FastFood.web.styles.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FastFood.web.bundle.scp.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FastFood.web.bundle.scp.css",
       "SourceId": "FastFood.web",
       "SourceType": "Computed",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "FastFood.web.bundle.scp.css",
       "AssetKind": "All",
@@ -1192,13 +1192,13 @@
       "AssetTraitValue": "ProjectBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "G:\\Project\\FastFood.web\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FastFood.web.bundle.scp.css"
+      "OriginalItemSpec": "E:\\Project\\FastFood\\FastFood.web\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FastFood.web.bundle.scp.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\css\\site.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\css\\site.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "css/site.css",
       "AssetKind": "All",
@@ -1214,10 +1214,10 @@
       "OriginalItemSpec": "wwwroot\\css\\site.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\favicon.ico",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\favicon.ico",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "favicon.ico",
       "AssetKind": "All",
@@ -1233,10 +1233,10 @@
       "OriginalItemSpec": "wwwroot\\favicon.ico"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\02b62891-bcdc-4925-bad3-58ceada1213e-Fruit Smoothie Bowl.jpg",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\02b62891-bcdc-4925-bad3-58ceada1213e-Fruit Smoothie Bowl.jpg",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/02b62891-bcdc-4925-bad3-58ceada1213e-Fruit Smoothie Bowl.jpg",
       "AssetKind": "All",
@@ -1252,10 +1252,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\02b62891-bcdc-4925-bad3-58ceada1213e-Fruit Smoothie Bowl.jpg"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\0b78e071-0be0-4d96-a857-99f4c3068840-Paratha (Aloo Paratha, Paneer Paratha).jpg",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\0b78e071-0be0-4d96-a857-99f4c3068840-Paratha (Aloo Paratha, Paneer Paratha).jpg",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/0b78e071-0be0-4d96-a857-99f4c3068840-Paratha (Aloo Paratha, Paneer Paratha).jpg",
       "AssetKind": "All",
@@ -1271,10 +1271,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\0b78e071-0be0-4d96-a857-99f4c3068840-Paratha (Aloo Paratha, Paneer Paratha).jpg"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\18bc2e6d-4350-488f-af17-1c19184409ce-Roti.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\18bc2e6d-4350-488f-af17-1c19184409ce-Roti.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/18bc2e6d-4350-488f-af17-1c19184409ce-Roti.jfif",
       "AssetKind": "All",
@@ -1290,10 +1290,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\18bc2e6d-4350-488f-af17-1c19184409ce-Roti.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\1e975758-a49e-4875-8622-3ee363107b76-bbq-hamburger-hero.jpg",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\1e975758-a49e-4875-8622-3ee363107b76-bbq-hamburger-hero.jpg",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/1e975758-a49e-4875-8622-3ee363107b76-bbq-hamburger-hero.jpg",
       "AssetKind": "All",
@@ -1309,10 +1309,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\1e975758-a49e-4875-8622-3ee363107b76-bbq-hamburger-hero.jpg"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\1f149d84-7d6a-4195-b4fe-b959589ef528-friesregular.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\1f149d84-7d6a-4195-b4fe-b959589ef528-friesregular.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/1f149d84-7d6a-4195-b4fe-b959589ef528-friesregular.jfif",
       "AssetKind": "All",
@@ -1328,10 +1328,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\1f149d84-7d6a-4195-b4fe-b959589ef528-friesregular.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\1fd5bd55-1d8f-4076-a213-4b3e650d7bc9-plain-Dosa.jpg",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\1fd5bd55-1d8f-4076-a213-4b3e650d7bc9-plain-Dosa.jpg",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/1fd5bd55-1d8f-4076-a213-4b3e650d7bc9-plain-Dosa.jpg",
       "AssetKind": "All",
@@ -1347,10 +1347,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\1fd5bd55-1d8f-4076-a213-4b3e650d7bc9-plain-Dosa.jpg"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\22605e83-e168-4e84-823c-1731967d59e2-Cheeseburger.jpg",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\22605e83-e168-4e84-823c-1731967d59e2-Cheeseburger.jpg",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/22605e83-e168-4e84-823c-1731967d59e2-Cheeseburger.jpg",
       "AssetKind": "All",
@@ -1366,10 +1366,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\22605e83-e168-4e84-823c-1731967d59e2-Cheeseburger.jpg"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\29f1968a-8405-47ab-af7b-7410c0fe1654-bbq-chicken-pizza.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\29f1968a-8405-47ab-af7b-7410c0fe1654-bbq-chicken-pizza.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/29f1968a-8405-47ab-af7b-7410c0fe1654-bbq-chicken-pizza.jfif",
       "AssetKind": "All",
@@ -1385,10 +1385,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\29f1968a-8405-47ab-af7b-7410c0fe1654-bbq-chicken-pizza.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\3bc6c83b-2f2a-4b9a-a43f-4083f3fedf57-coockies.jpg",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\3bc6c83b-2f2a-4b9a-a43f-4083f3fedf57-coockies.jpg",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/3bc6c83b-2f2a-4b9a-a43f-4083f3fedf57-coockies.jpg",
       "AssetKind": "All",
@@ -1404,10 +1404,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\3bc6c83b-2f2a-4b9a-a43f-4083f3fedf57-coockies.jpg"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\5a91b14f-0d17-40c3-a7ad-d860272fcc1f-Aloo-Tikki-LS-1.jpg",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\5a91b14f-0d17-40c3-a7ad-d860272fcc1f-Aloo-Tikki-LS-1.jpg",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/5a91b14f-0d17-40c3-a7ad-d860272fcc1f-Aloo-Tikki-LS-1.jpg",
       "AssetKind": "All",
@@ -1423,10 +1423,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\5a91b14f-0d17-40c3-a7ad-d860272fcc1f-Aloo-Tikki-LS-1.jpg"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\5cf509de-2cd7-4381-9762-bd5f742a7e63-Raita (Cucumber Raita, Boondi Raita).jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\5cf509de-2cd7-4381-9762-bd5f742a7e63-Raita (Cucumber Raita, Boondi Raita).jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/5cf509de-2cd7-4381-9762-bd5f742a7e63-Raita (Cucumber Raita, Boondi Raita).jfif",
       "AssetKind": "All",
@@ -1442,10 +1442,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\5cf509de-2cd7-4381-9762-bd5f742a7e63-Raita (Cucumber Raita, Boondi Raita).jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\665be966-89ca-4177-b59f-0d880bc4c127-Vegetable Biryani.jpg",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\665be966-89ca-4177-b59f-0d880bc4c127-Vegetable Biryani.jpg",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/665be966-89ca-4177-b59f-0d880bc4c127-Vegetable Biryani.jpg",
       "AssetKind": "All",
@@ -1461,10 +1461,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\665be966-89ca-4177-b59f-0d880bc4c127-Vegetable Biryani.jpg"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\7070deb0-7549-4587-b091-d73fccc33d4f-Poha (flattened rice with spices and vegetables).jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\7070deb0-7549-4587-b091-d73fccc33d4f-Poha (flattened rice with spices and vegetables).jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/7070deb0-7549-4587-b091-d73fccc33d4f-Poha (flattened rice with spices and vegetables).jfif",
       "AssetKind": "All",
@@ -1480,10 +1480,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\7070deb0-7549-4587-b091-d73fccc33d4f-Poha (flattened rice with spices and vegetables).jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\99653c5a-cb3c-4b20-b28e-19bb05ffd457-Kachumber (Cucumber, Tomato, Onion Salad).jpg",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\99653c5a-cb3c-4b20-b28e-19bb05ffd457-Kachumber (Cucumber, Tomato, Onion Salad).jpg",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/99653c5a-cb3c-4b20-b28e-19bb05ffd457-Kachumber (Cucumber, Tomato, Onion Salad).jpg",
       "AssetKind": "All",
@@ -1499,10 +1499,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\99653c5a-cb3c-4b20-b28e-19bb05ffd457-Kachumber (Cucumber, Tomato, Onion Salad).jpg"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\9e4f93ed-9ebb-46b1-8129-49ccec7c26c5-Dahi (yogurt) with fruits and nuts.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\9e4f93ed-9ebb-46b1-8129-49ccec7c26c5-Dahi (yogurt) with fruits and nuts.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/9e4f93ed-9ebb-46b1-8129-49ccec7c26c5-Dahi (yogurt) with fruits and nuts.jfif",
       "AssetKind": "All",
@@ -1518,10 +1518,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\9e4f93ed-9ebb-46b1-8129-49ccec7c26c5-Dahi (yogurt) with fruits and nuts.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\a8e5e0a8-2d43-41c0-abf9-4f313fb8801d-Pulao.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\a8e5e0a8-2d43-41c0-abf9-4f313fb8801d-Pulao.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/a8e5e0a8-2d43-41c0-abf9-4f313fb8801d-Pulao.jfif",
       "AssetKind": "All",
@@ -1537,10 +1537,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\a8e5e0a8-2d43-41c0-abf9-4f313fb8801d-Pulao.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\b0cde6b5-db8b-4414-a1a8-058b16a9023c-images.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\b0cde6b5-db8b-4414-a1a8-058b16a9023c-images.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/b0cde6b5-db8b-4414-a1a8-058b16a9023c-images.jfif",
       "AssetKind": "All",
@@ -1556,10 +1556,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\b0cde6b5-db8b-4414-a1a8-058b16a9023c-images.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\bd46e41e-8892-43eb-9cb8-fc904a002fbb-image-894677-1715678908.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\bd46e41e-8892-43eb-9cb8-fc904a002fbb-image-894677-1715678908.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/bd46e41e-8892-43eb-9cb8-fc904a002fbb-image-894677-1715678908.jfif",
       "AssetKind": "All",
@@ -1575,10 +1575,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\bd46e41e-8892-43eb-9cb8-fc904a002fbb-image-894677-1715678908.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\cd950ef5-d7a8-497a-9bf9-0f570d74f8d0-Baingan Bharta.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\cd950ef5-d7a8-497a-9bf9-0f570d74f8d0-Baingan Bharta.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/cd950ef5-d7a8-497a-9bf9-0f570d74f8d0-Baingan Bharta.jfif",
       "AssetKind": "All",
@@ -1594,10 +1594,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\cd950ef5-d7a8-497a-9bf9-0f570d74f8d0-Baingan Bharta.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\cfc8831d-2882-45e3-828c-e695d3476918-Vada_3.webp",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\cfc8831d-2882-45e3-828c-e695d3476918-Vada_3.webp",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/cfc8831d-2882-45e3-828c-e695d3476918-Vada_3.webp",
       "AssetKind": "All",
@@ -1613,10 +1613,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\cfc8831d-2882-45e3-828c-e695d3476918-Vada_3.webp"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\d77cbea2-49b3-4829-8515-d8eedb00b8ce-vegetable-curry-recipe.jpg",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\d77cbea2-49b3-4829-8515-d8eedb00b8ce-vegetable-curry-recipe.jpg",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/d77cbea2-49b3-4829-8515-d8eedb00b8ce-vegetable-curry-recipe.jpg",
       "AssetKind": "All",
@@ -1632,10 +1632,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\d77cbea2-49b3-4829-8515-d8eedb00b8ce-vegetable-curry-recipe.jpg"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\dbab1703-6d25-4908-8d14-8f685a156624-patoto-fries.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\dbab1703-6d25-4908-8d14-8f685a156624-patoto-fries.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/dbab1703-6d25-4908-8d14-8f685a156624-patoto-fries.jfif",
       "AssetKind": "All",
@@ -1651,10 +1651,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\dbab1703-6d25-4908-8d14-8f685a156624-patoto-fries.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\e1a09af0-cf1b-4ff0-afa5-bc5231ac74f5-Curries Paneer Butter Masala.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\e1a09af0-cf1b-4ff0-afa5-bc5231ac74f5-Curries Paneer Butter Masala.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/e1a09af0-cf1b-4ff0-afa5-bc5231ac74f5-Curries Paneer Butter Masala.jfif",
       "AssetKind": "All",
@@ -1670,10 +1670,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\e1a09af0-cf1b-4ff0-afa5-bc5231ac74f5-Curries Paneer Butter Masala.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\e267b075-4b29-4acb-a903-5c8c4b6713dd-Upma (semolina porridge with vegetables).jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\e267b075-4b29-4acb-a903-5c8c4b6713dd-Upma (semolina porridge with vegetables).jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/e267b075-4b29-4acb-a903-5c8c4b6713dd-Upma (semolina porridge with vegetables).jfif",
       "AssetKind": "All",
@@ -1689,10 +1689,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\e267b075-4b29-4acb-a903-5c8c4b6713dd-Upma (semolina porridge with vegetables).jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\edb51e29-25a9-47f8-a476-f7d27680f233-masalaDosa.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\edb51e29-25a9-47f8-a476-f7d27680f233-masalaDosa.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/edb51e29-25a9-47f8-a476-f7d27680f233-masalaDosa.jfif",
       "AssetKind": "All",
@@ -1708,10 +1708,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\edb51e29-25a9-47f8-a476-f7d27680f233-masalaDosa.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\edc73046-30d9-420c-b7db-d38d5c093329-Cereals and Porridge.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\edc73046-30d9-420c-b7db-d38d5c093329-Cereals and Porridge.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/edc73046-30d9-420c-b7db-d38d5c093329-Cereals and Porridge.jfif",
       "AssetKind": "All",
@@ -1727,10 +1727,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\edc73046-30d9-420c-b7db-d38d5c093329-Cereals and Porridge.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\ef017285-d86b-4fb2-b7a6-5bbee0cfc6e2-Curries Dal Tadka.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\ef017285-d86b-4fb2-b7a6-5bbee0cfc6e2-Curries Dal Tadka.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/ef017285-d86b-4fb2-b7a6-5bbee0cfc6e2-Curries Dal Tadka.jfif",
       "AssetKind": "All",
@@ -1746,10 +1746,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\ef017285-d86b-4fb2-b7a6-5bbee0cfc6e2-Curries Dal Tadka.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\ef211537-8a29-4e64-a3c3-65061e040098-Curries Chana Masala.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\ef211537-8a29-4e64-a3c3-65061e040098-Curries Chana Masala.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/ef211537-8a29-4e64-a3c3-65061e040098-Curries Chana Masala.jfif",
       "AssetKind": "All",
@@ -1765,10 +1765,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\ef211537-8a29-4e64-a3c3-65061e040098-Curries Chana Masala.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\f0521072-996d-493c-8cab-613fe3b53b73-milksheck.jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\f0521072-996d-493c-8cab-613fe3b53b73-milksheck.jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/f0521072-996d-493c-8cab-613fe3b53b73-milksheck.jfif",
       "AssetKind": "All",
@@ -1784,10 +1784,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\f0521072-996d-493c-8cab-613fe3b53b73-milksheck.jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\Images\\Items\\f6138c27-1263-405a-b1c0-924af3539dcc-Naan (Plain, Garlic, Butter).jfif",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\Images\\Items\\f6138c27-1263-405a-b1c0-924af3539dcc-Naan (Plain, Garlic, Butter).jfif",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "Images/Items/f6138c27-1263-405a-b1c0-924af3539dcc-Naan (Plain, Garlic, Butter).jfif",
       "AssetKind": "All",
@@ -1803,10 +1803,10 @@
       "OriginalItemSpec": "wwwroot\\Images\\Items\\f6138c27-1263-405a-b1c0-924af3539dcc-Naan (Plain, Garlic, Butter).jfif"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\js\\site.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\js\\site.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "js/site.js",
       "AssetKind": "All",
@@ -1822,10 +1822,10 @@
       "OriginalItemSpec": "wwwroot\\js\\site.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css",
       "AssetKind": "All",
@@ -1841,10 +1841,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css.map",
       "AssetKind": "All",
@@ -1860,10 +1860,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css",
       "AssetKind": "All",
@@ -1879,10 +1879,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css.map",
       "AssetKind": "All",
@@ -1898,10 +1898,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css",
       "AssetKind": "All",
@@ -1917,10 +1917,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css.map",
       "AssetKind": "All",
@@ -1936,10 +1936,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css",
       "AssetKind": "All",
@@ -1955,10 +1955,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
       "AssetKind": "All",
@@ -1974,10 +1974,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css",
       "AssetKind": "All",
@@ -1993,10 +1993,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css.map",
       "AssetKind": "All",
@@ -2012,10 +2012,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css",
       "AssetKind": "All",
@@ -2031,10 +2031,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
       "AssetKind": "All",
@@ -2050,10 +2050,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
       "AssetKind": "All",
@@ -2069,10 +2069,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
       "AssetKind": "All",
@@ -2088,10 +2088,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
       "AssetKind": "All",
@@ -2107,10 +2107,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
       "AssetKind": "All",
@@ -2126,10 +2126,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css",
       "AssetKind": "All",
@@ -2145,10 +2145,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css.map",
       "AssetKind": "All",
@@ -2164,10 +2164,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css",
       "AssetKind": "All",
@@ -2183,10 +2183,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
       "AssetKind": "All",
@@ -2202,10 +2202,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
       "AssetKind": "All",
@@ -2221,10 +2221,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
       "AssetKind": "All",
@@ -2240,10 +2240,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
       "AssetKind": "All",
@@ -2259,10 +2259,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
       "AssetKind": "All",
@@ -2278,10 +2278,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css",
       "AssetKind": "All",
@@ -2297,10 +2297,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css.map",
       "AssetKind": "All",
@@ -2316,10 +2316,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css",
       "AssetKind": "All",
@@ -2335,10 +2335,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
       "AssetKind": "All",
@@ -2354,10 +2354,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
       "AssetKind": "All",
@@ -2373,10 +2373,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
       "AssetKind": "All",
@@ -2392,10 +2392,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
       "AssetKind": "All",
@@ -2411,10 +2411,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
       "AssetKind": "All",
@@ -2430,10 +2430,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js",
       "AssetKind": "All",
@@ -2449,10 +2449,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js.map",
       "AssetKind": "All",
@@ -2468,10 +2468,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
       "AssetKind": "All",
@@ -2487,10 +2487,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
       "AssetKind": "All",
@@ -2506,10 +2506,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js",
       "AssetKind": "All",
@@ -2525,10 +2525,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js.map",
       "AssetKind": "All",
@@ -2544,10 +2544,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js",
       "AssetKind": "All",
@@ -2563,10 +2563,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
       "AssetKind": "All",
@@ -2582,10 +2582,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js",
       "AssetKind": "All",
@@ -2601,10 +2601,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js.map",
       "AssetKind": "All",
@@ -2620,10 +2620,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js",
       "AssetKind": "All",
@@ -2639,10 +2639,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js.map",
       "AssetKind": "All",
@@ -2658,10 +2658,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\bootstrap\\LICENSE",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/bootstrap/LICENSE",
       "AssetKind": "All",
@@ -2677,10 +2677,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\LICENSE"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery\\dist\\jquery.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery/dist/jquery.js",
       "AssetKind": "All",
@@ -2696,10 +2696,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery/dist/jquery.min.js",
       "AssetKind": "All",
@@ -2715,10 +2715,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery/dist/jquery.min.map",
       "AssetKind": "All",
@@ -2734,10 +2734,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.map"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery\\LICENSE.txt",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery/LICENSE.txt",
       "AssetKind": "All",
@@ -2753,10 +2753,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\LICENSE.txt"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.js",
       "AssetKind": "All",
@@ -2772,10 +2772,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.min.js",
       "AssetKind": "All",
@@ -2791,10 +2791,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.js",
       "AssetKind": "All",
@@ -2810,10 +2810,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.min.js",
       "AssetKind": "All",
@@ -2829,10 +2829,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery-validation/LICENSE.md",
       "AssetKind": "All",
@@ -2848,10 +2848,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\LICENSE.md"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
       "AssetKind": "All",
@@ -2867,10 +2867,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
       "AssetKind": "All",
@@ -2886,10 +2886,10 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
     },
     {
-      "Identity": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "Identity": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
       "SourceId": "FastFood.web",
       "SourceType": "Discovered",
-      "ContentRoot": "G:\\Project\\FastFood.web\\FastFood.web\\wwwroot\\",
+      "ContentRoot": "E:\\Project\\FastFood\\FastFood.web\\wwwroot\\",
       "BasePath": "_content/FastFood.web",
       "RelativePath": "lib/jquery-validation-unobtrusive/LICENSE.txt",
       "AssetKind": "All",
